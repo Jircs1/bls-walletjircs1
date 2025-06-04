@@ -23,7 +23,7 @@
   "dependencies": {
     "@thehubbleproject/bls": "^0.5.1",
     "ethers": "^5.7.2",
-    "node-fetch": "2.6.7"
+    "node-fetch": "2.7.0"
   },
   "devDependencies": {
     "@istanbuljs/nyc-config-typescript": "^1.0.2",
